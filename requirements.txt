@@ -1,0 +1,19 @@
+# Data
+pandas
+duckdb
+
+# PDF reading
+pymupdf
+
+# LLM
+groq
+python-dotenv
+
+# RAG
+sentence-transformers
+chromadb
+rank-bm25
+
+# Notebooks
+jupyter
+ipykernel

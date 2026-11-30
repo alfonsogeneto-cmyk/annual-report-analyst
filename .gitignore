@@ -1,0 +1,14 @@
+# Secrets (API keys)
+.env
+
+# Data files (too big for git, downloaded by the notebooks)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
