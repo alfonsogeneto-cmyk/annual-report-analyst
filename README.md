@@ -25,7 +25,14 @@ _Coming soon_
 
 ## Results
 
-_Coming soon_
+All versions use the same answering model (`openai/gpt-oss-20b`), the same validated judge (`openai/gpt-oss-120b`) and the same 150 questions.
+
+| Version | Overall | metrics-generated | domain-relevant | novel-generated |
+|---|---|---|---|---|
+| No RAG (baseline) | 12.7% | 4.0% | 8.0% | 26.0% |
+| Basic RAG | _coming soon_ | | | |
+| Improved retrieval | _coming soon_ | | | |
+| Multi-agent | _coming soon_ | | | |_Coming soon_
 
 ## How to run
 
