@@ -36,4 +36,15 @@ All versions use the same answering model (`openai/gpt-oss-20b`), the same valid
 
 ## How to run
 
-_Coming soon_
+## How to run
+
+1. Clone the repository and create a virtual environment with **Python 3.11**:
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate        # Windows
+   pip install -r requirements.txt
+   ```
+2. Copy `.env.example` to `.env` and add your [Groq API key](https://console.groq.com/keys). The other settings have defaults that work out of the box.
+3. Run the notebooks in order (`01` → `05`). Long steps are cached and resumable:
+   - PDF parsing (notebook 04): ~1.5-2 h on CPU
+   - Embeddings (notebook 05): ~1-1.5 h on CPU
