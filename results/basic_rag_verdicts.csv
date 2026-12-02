@@ -1,0 +1,151 @@
+financebench_id,rag_verdict,rag_reason
+financebench_id_03029,INCORRECT,"The candidate answer refuses to provide the required figure, which does not match the correct answer."
+financebench_id_04672,INCORRECT,The candidate answer does not provide the required net PPNE value and instead claims the information is unavailable.
+financebench_id_00499,INCORRECT,"The candidate answer refuses to answer the question, which is considered incorrect."
+financebench_id_01226,INCORRECT,"The candidate lists different margin drivers (raw‑material, logistics, compensation, etc.) and omits the specific one‑off charges cited in the correct answer, so it does not match the required explanation."
+financebench_id_01865,INCORRECT,The candidate answer refuses to provide the required information.
+financebench_id_00807,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer."
+financebench_id_00941,INCORRECT,"The candidate answer refuses to provide the required list of debt securities, which does not match the correct answer."
+financebench_id_01858,CORRECT,"The candidate confirms the stable, increasing dividend trend for 65 years, matching the correct answer."
+financebench_id_02987,CORRECT,The candidate's value 24.25 matches the correct answer 24.26 within acceptable rounding tolerance.
+financebench_id_07966,INCORRECT,"The candidate answer refuses to provide the required percentage, not matching the correct answer."
+financebench_id_04735,INCORRECT,"The candidate refused to provide the operating cash flow ratio, which does not match the correct answer of 0.66."
+financebench_id_07507,INCORRECT,"The candidate answer refuses to provide the required percentage, not matching the correct answer."
+financebench_id_03856,INCORRECT,"The candidate answer refuses to provide the required operating cash flow ratio, not matching the correct value."
+financebench_id_00438,INCORRECT,"The candidate answer refuses to answer the question, providing no information about Adobe's operating margin."
+financebench_id_00591,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct affirmative answer."
+financebench_id_01319,CORRECT,The candidate answer matches the correct answer of 0.
+financebench_id_00540,INCORRECT,"The candidate answer refuses to provide the inventory turnover figure, which is required."
+financebench_id_10420,INCORRECT,The candidate answer does not provide the ROA value and refuses to answer.
+financebench_id_06655,INCORRECT,"The candidate answer refuses to provide the DPO value, thus does not match the correct answer."
+financebench_id_08135,INCORRECT,"The candidate refused to provide the required percentage, not matching the correct answer"
+financebench_id_08286,INCORRECT,"The candidate answer refuses to provide the net income figure, thus does not match the correct answer."
+financebench_id_03882,CORRECT,"The candidate’s $1,615.9 million matches the correct $1,616 million within rounding tolerance."
+financebench_id_01935,INCORRECT,"The answer omits the key substitution/novation aspect of the filing, mentioning only the supplemental indentures."
+financebench_id_00799,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer."
+financebench_id_01079,INCORRECT,"The candidate answer refuses to provide the acquisitions, not matching the correct answer."
+financebench_id_01148,CORRECT,"The candidate correctly states that Amcor operates in the packaging industry, matching the correct answer."
+financebench_id_00684,INCORRECT,"The candidate answer refuses to answer, providing no response to the question."
+financebench_id_01936,INCORRECT,"The candidate answer refuses to provide the required information, not matching the correct answer."
+financebench_id_01928,INCORRECT,The candidate answer does not provide the required EBITDA figure and instead claims the information is unavailable.
+financebench_id_01930,INCORRECT,The candidate answer refuses to provide the required information instead of stating that the real growth was flat.
+financebench_id_03069,INCORRECT,The candidate refused to provide the required 4.2% figure
+financebench_id_00222,INCORRECT,"The candidate answer refuses to answer and claims lack of information, which does not match the correct answer."
+financebench_id_00995,INCORRECT,"The answer omits many major product lines such as DPUs, FPGAs, Adaptive SoC, semi‑custom SoC and embedded CPUs/APUs that are listed in the correct answer."
+financebench_id_01198,INCORRECT,"The answer cites acquisitions (Xilinx, Pensando) instead of the higher EPYC, semi‑custom sales and Xilinx embedded product sales listed in the correct answer."
+financebench_id_00917,INCORRECT,The candidate answer does not provide the required explanation and instead claims the information is unavailable.
+financebench_id_01279,INCORRECT,"The candidate refuses to answer, providing no answer to the cash flow source."
+financebench_id_00563,INCORRECT,The candidate answer does not provide the required segment and instead claims the information is unavailable.
+financebench_id_00757,INCORRECT,"The candidate claims the information is unavailable, contradicting the correct answer that AMD did report a 16% customer concentration."
+financebench_id_00476,INCORRECT,The candidate answer does not provide the correct answer (none) and instead claims the information is unavailable.
+financebench_id_01028,INCORRECT,"The candidate lists specific countries instead of the required regions (United States, EMEA, APAC, LACC) and does not provide the same geographic categories."
+financebench_id_00723,INCORRECT,"The candidate says the information is unavailable, not that operating margin is not a useful metric as required."
+financebench_id_00720,INCORRECT,"The candidate says the information is not available, rather than stating that gross margin is not a useful metric as the correct answer does."
+financebench_id_01351,CORRECT,"Candidate correctly states the tax rate fell from 24.6% to 21.6%, a 3.0‑percentage‑point drop, matching the correct answer."
+financebench_id_01964,INCORRECT,The candidate answer refuses to answer and does not state the correct liability.
+financebench_id_01981,INCORRECT,The candidate answer does not provide the required 'Yes' and instead claims lack of information.
+financebench_id_05718,INCORRECT,"The candidate answer refuses to provide the dividend amount, which does not match the correct answer of $0.40."
+financebench_id_04254,CORRECT,"The candidate provides the same $1,832 million value as the correct answer."
+financebench_id_00070,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer."
+financebench_id_02608,INCORRECT,"The candidate did not provide the required net profit margin value, refusing to answer."
+financebench_id_04417,INCORRECT,"The candidate answer refuses to provide the required inventory amount, not matching the correct value."
+financebench_id_00685,INCORRECT,"The candidate answer refuses to answer, providing no information about the consistency of margins."
+financebench_id_01077,INCORRECT,"The candidate answer refuses to provide the acquisitions, not matching the correct answer."
+financebench_id_01275,INCORRECT,The candidate answer does not provide the required information and claims the data is unavailable.
+financebench_id_00288,INCORRECT,"The candidate answer refuses to answer, providing no information about the cash decline."
+financebench_id_00460,INCORRECT,"The candidate answer refuses to answer, claiming the information is unavailable, which does not match the correct answer."
+financebench_id_01902,INCORRECT,The candidate answer does not provide the required information and claims the data is unavailable.
+financebench_id_04660,INCORRECT,The candidate answer does not provide the required working capital ratio and refuses to answer.
+financebench_id_03838,INCORRECT,"The candidate answer refuses to provide the required growth rate, not matching the correct answer"
+financebench_id_07661,INCORRECT,The candidate's figure $848.15 million does not match the correct cash flow from operating activities of $382 million for FY2020.
+financebench_id_10285,INCORRECT,"The candidate answer refuses to provide the required figure, not matching the correct value."
+financebench_id_00517,CORRECT,The candidate lists the same three categories with percentages matching the correct answer.
+financebench_id_01091,INCORRECT,"The candidate answer refuses to answer, stating the information is not present, which does not match the correct affirmative response."
+financebench_id_00678,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer."
+financebench_id_01290,INCORRECT,The candidate answer refuses to answer and does not provide the required information.
+financebench_id_00464,CORRECT,"The candidate answer matches the correct answer, stating Boeing's business is subject to cyclicality because the airline industry is cyclical."
+financebench_id_00494,INCORRECT,"The answer omits the specific aircraft (737, 777X, 787) and provides a different detail, not matching the correct forecast description."
+financebench_id_00585,INCORRECT,"The candidate answer refuses to provide the tax rates, not matching the required comparison."
+financebench_id_03473,INCORRECT,"The candidate refused to provide the ROA value, which does not match the correct answer"
+financebench_id_09724,INCORRECT,"The candidate refused to provide the required COGS margin percentage, which is required."
+financebench_id_06272,INCORRECT,"The candidate answer refuses to provide the dividend payout ratio, which does not match the correct answer of 0.8."
+financebench_id_10130,INCORRECT,The candidate's DPO value of 44.00 differs significantly from the correct value of 63.86.
+financebench_id_02981,INCORRECT,"The candidate answer refuses to provide the required percentage, which does not match the correct answer of 10.3%."
+financebench_id_01346,INCORRECT,"The candidate answer refuses to provide the tax rate change, not matching the correct answer."
+financebench_id_00005,INCORRECT,"The candidate answer refuses to answer, claiming lack of information, instead of stating the positive working capital."
+financebench_id_04209,INCORRECT,"The candidate answer refuses to provide the required asset figure, not matching the correct answer."
+financebench_id_05915,INCORRECT,"The candidate refused to provide the ratio, not matching the correct answer"
+financebench_id_00790,INCORRECT,"The candidate answer refuses to answer the question, providing no response."
+financebench_id_01107,CORRECT,"The candidate correctly confirms CVS Health has ongoing legally significant opioid litigation in 2022‑2020, aligning with the correct answer’s assertion of material legal battles."
+financebench_id_01244,CORRECT,"The candidate correctly states that CVS paid a $0.55 quarterly dividend in Q2 FY2022, matching the correct answer."
+financebench_id_00839,INCORRECT,"The candidate answer says she has no similar CEO experience, contradicting the correct answer that she was CEO of Ulta Beauty, a similar retailer."
+financebench_id_00822,INCORRECT,"The candidate answer claims the information is unavailable, contradicting the correct answer that identifies Richard A. Johnson."
+financebench_id_04103,INCORRECT,"The candidate answer refuses to provide the cash conversion cycle value, not matching the correct answer"
+financebench_id_03471,INCORRECT,"The candidate answer refuses to provide the ratio, which does not match the correct answer of 0.68."
+financebench_id_04854,INCORRECT,The candidate answer refuses to provide the required free cash flow value.
+financebench_id_10136,INCORRECT,The candidate refused to provide the retention ratio and gave no numeric answer.
+financebench_id_00956,CORRECT,"The candidate answer also says No and cites the 1.3% sales growth, matching the correct answer without contradiction."
+financebench_id_00669,INCORRECT,"The candidate answer refuses to provide the required drivers, offering no relevant information."
+financebench_id_00711,INCORRECT,"The candidate answer refuses to provide the inventory turnover ratio, which is required."
+financebench_id_00651,INCORRECT,"Candidate says growth will accelerate, contradicting the correct answer that it will decelerate."
+financebench_id_01484,INCORRECT,The candidate’s international sales decline (11.5%) contradicts the correct decline of 0.6%.
+financebench_id_01488,CORRECT,The candidate correctly identifies the Consumer Health business segment as the discontinued operation.
+financebench_id_01490,CORRECT,The candidate answer matches the correct amount of approximately $20 billion.
+financebench_id_01491,CORRECT,The candidate answer matches the correct amount of $13.2 billion.
+financebench_id_01487,INCORRECT,"The candidate answer refuses to answer, providing no information about the net earnings percentage change."
+financebench_id_00299,INCORRECT,The candidate refused to answer instead of providing the segment and net revenue.
+financebench_id_02119,INCORRECT,The candidate answer refuses to provide the required $66.56 per share value.
+financebench_id_00206,INCORRECT,The candidate answer does not state that gross margin is irrelevant for JPM and instead claims the information is missing.
+financebench_id_00394,INCORRECT,"The candidate answer refuses to provide the required information, not matching the correct answer."
+financebench_id_02049,INCORRECT,"The candidate answer refuses to answer, not providing the required yes/decrease response."
+financebench_id_10499,INCORRECT,"The candidate answer refuses to provide the required ratio, which does not match the correct answer of 6.25."
+financebench_id_04412,INCORRECT,"The candidate answer refuses to provide the required ratio, which does not match the correct answer of 1.33."
+financebench_id_03031,INCORRECT,"The candidate refused to provide the net working capital value, which does not match the correct answer."
+financebench_id_03718,INCORRECT,"The candidate answer refuses to provide the required CAGR value, which does not match the correct answer of 0.4%."
+financebench_id_04171,INCORRECT,"The candidate refused to provide the FY2018 accounts payable amount, which is required."
+financebench_id_03849,INCORRECT,The candidate refused to provide the required percentage value.
+financebench_id_01254,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct affirmative answer."
+financebench_id_00382,CORRECT,"The candidate correctly identifies Las Vegas (Strip) resorts as the region with the highest EBITDAR contribution, matching the correct answer."
+financebench_id_01911,INCORRECT,"The candidate answer refuses to provide the ratio, whereas the correct answer states the ratio is zero."
+financebench_id_01912,INCORRECT,"The candidate names a different region (Regional Operations) and provides unrelated figures, contradicting the correct answer that MGM China had the worst performance."
+financebench_id_00407,CORRECT,Candidate correctly identifies corporate bonds as the largest short-term investment
+financebench_id_04700,INCORRECT,"The candidate refused to provide the FY2016 COGS value, which is required."
+financebench_id_00552,INCORRECT,"The candidate answer refuses to answer, claiming lack of information, which does not match the correct answer."
+financebench_id_04458,INCORRECT,"The candidate refused to provide the required EBITDA margin, not matching the correct 5.4% answer."
+financebench_id_03282,INCORRECT,"The candidate refused to provide the required liability figure, not matching the correct answer."
+financebench_id_04302,INCORRECT,"The candidate answer refuses to provide the required percentage, which does not match the correct answer of 55.1%."
+financebench_id_03531,CORRECT,"The candidate answer matches the correct value of $16,525 million."
+financebench_id_04080,INCORRECT,"The candidate refused to provide the inventory turnover ratio, which does not match the correct answer of 3.46."
+financebench_id_01163,INCORRECT,"The candidate refuses to answer, providing no answer to the question."
+financebench_id_00080,INCORRECT,"The candidate answer refuses to answer and claims lack of information, not providing the required positive working capital value."
+financebench_id_04980,INCORRECT,"The candidate answer refuses to provide the FY2021 capital expenditure amount, which does not match the correct $4.60 billion."
+financebench_id_01009,INCORRECT,The candidate answer does not list the specific geographies requested and instead gives a vague global statement.
+financebench_id_00735,INCORRECT,"The candidate answer does not state that Pepsico has no material legal battles, but instead claims the information is unavailable."
+financebench_id_01328,INCORRECT,"Candidate answer states 0, but the correct restructuring cost is $411 million."
+financebench_id_03620,INCORRECT,"The candidate answer refuses to provide the required EBITDA less capex figure, thus does not match the correct answer."
+financebench_id_04481,INCORRECT,The candidate refused to provide the required EBITDA margin value.
+financebench_id_01482,INCORRECT,"The candidate answer refuses to answer, providing no information about the vote outcome."
+financebench_id_00705,CORRECT,"Candidate gives the same $400,000,000 amount as the correct answer."
+financebench_id_00882,CORRECT,The candidate answer matches the correct total amount exactly.
+financebench_id_01474,CORRECT,The candidate cites the same strong start reason and adds compatible details without contradiction.
+financebench_id_01476,CORRECT,Candidate answer exactly matches the correct value of 1 percentage point.
+financebench_id_00302,INCORRECT,"The candidate refuses to answer, providing no answer to the question."
+financebench_id_00702,INCORRECT,"The candidate answer says the information is not available, which contradicts the correct answer that specifies a specific event."
+financebench_id_02416,INCORRECT,The candidate answer does not provide the three companies and instead claims the information is unavailable.
+financebench_id_00283,INCORRECT,"The candidate's figure (70 million) deviates by about 10% from the correct amount (77.78 million), exceeding the 1% tolerance."
+financebench_id_00724,INCORRECT,"The candidate answer refuses to provide the required region, not matching the correct answer."
+financebench_id_02419,CORRECT,"The candidate correctly answers Yes and identifies Upjohn as the segment being spun off, matching the correct answer."
+financebench_id_00746,INCORRECT,"The candidate answer does not state that there are none, instead claims the information is unavailable."
+financebench_id_00521,INCORRECT,"The candidate answer refuses to answer, whereas the correct answer states there were no acquisitions."
+financebench_id_00601,CORRECT,"Candidate includes lower marketing spend and higher sales boosting incentive‑compensation leverage, matching the correct answer, and adds non‑contradictory extra detail"
+financebench_id_00603,INCORRECT,The candidate answer refuses to answer and does not state the increase was due to opening new stores.
+financebench_id_00605,INCORRECT,"The candidate answer refuses to provide the required percentage, not matching the correct 36%."
+financebench_id_00606,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer that wages expense increased."
+financebench_id_00859,CORRECT,"The candidate correctly identifies cross‑currency swaps with the same $32,502 million notional value."
+financebench_id_02024,INCORRECT,"The candidate answer refuses to provide the required figures, not matching the correct answer."
+financebench_id_00216,INCORRECT,"The candidate answer refuses to answer, stating the information is not available, which does not match the correct answer."
+financebench_id_00215,CORRECT,"Candidate correctly answers Yes, indicating Verizon is capital intensive, aligning with the correct answer despite using different supporting data"
+financebench_id_00566,INCORRECT,"The candidate answer refuses to answer, providing no information about Verizon's debt change."
+financebench_id_06247,INCORRECT,"The candidate refused to provide the DPO value, not matching the correct answer"
+financebench_id_04784,INCORRECT,"The candidate answer states a -0.1% change, which does not match the correct +0.2% change."
+financebench_id_06741,INCORRECT,The candidate refused to provide the required EBITDA margin value.

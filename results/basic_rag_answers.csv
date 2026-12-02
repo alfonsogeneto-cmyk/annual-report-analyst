@@ -1,0 +1,176 @@
+financebench_id,rag_answer,rag_sources
+financebench_id_03029,The context does not contain this information.,3M_2018_10K|25;3M_2023Q2_10Q|72;3M_2022_10K|40;3M_2022_10K|36;3M_2023Q2_10Q|69
+financebench_id_04672,The context does not contain this information.,3M_2018_10K|50;3M_2018_10K|99;3M_2018_10K|50;3M_2018_10K|100;3M_2022_10K|41
+financebench_id_00499,The context does not contain this information.,3M_2023Q2_10Q|70;3M_2018_10K|46;3M_2022_10K|36;3M_2023Q2_10Q|69;3M_2018_10K|43
+financebench_id_01226,"**FY 2022 3M – Operating‑margin change**
+
+- Operating‑margin fell because 2022 saw **higher raw‑material, logistics and outsourced hard‑goods manufacturing costs**, **manufacturing‑productivity impacts**, and **increased compensation and benefit expenses** that together outweighed the leverage from sales growth and the benefits of restructuring actions and lower related charges.
+
+**Is operating margin useful for 3M?**  
+Yes. 3M’s management explicitly uses operating margin to gauge profitability after all operating costs and to inform financial, operating and planning decisions. The metric is therefore considered useful for the company.",3M_2018_10K|29;3M_2022_10K|32;3M_2018_10K|27;COCACOLA_2022_10K|49;COCACOLA_2021_10K|48
+financebench_id_01865,The context does not contain this information.,3M_2018_10K|14;3M_2018_10K|31;3M_2022_10K|33;3M_2022_10K|18;3M_2018_10K|27
+financebench_id_00807,The context does not contain this information.,3M_2022_10K|36;3M_2023Q2_10Q|69;3M_2018_10K|9;3M_2022_10K|36;3M_2022_10K|25
+financebench_id_00941,The context does not contain this information.,3M_2022_10K|41;3M_2022_10K|41;3M_2018_10K|43;3M_2023Q2_10Q|72;3M_2018_10K|3
+financebench_id_01858,"Yes. 3M has increased its dividend every year for at least 65 consecutive years (e.g., $1.44 per share in 2019 and $1.50 per share in 2023), indicating a stable, upward trend in dividend distribution.",3M_2018_10K|25;3M_2018_10K|42;3M_2022_10K|36;3M_2023Q2_10Q|72;3M_2022_10K|36
+financebench_id_02987,The FY2019 fixed asset turnover ratio is **24.25**.,ACTIVISIONBLIZZARD_2019_10K|102;ACTIVISIONBLIZZARD_2019_10K|68;ACTIVISIONBLIZZARD_2019_10K|101;ACTIVISIONBLIZZARD_2019_10K|92;ACTIVISIONBLIZZARD_2019_10K|72
+financebench_id_07966,The context does not contain this information.,ACTIVISIONBLIZZARD_2019_10K|100;ACTIVISIONBLIZZARD_2019_10K|100;ACTIVISIONBLIZZARD_2019_10K|39;ACTIVISIONBLIZZARD_2019_10K|93;ACTIVISIONBLIZZARD_2019_10K|172
+financebench_id_04735,The context does not contain this information.,COSTCO_2021_10K|28;AMERICANWATERWORKS_2020_10K|65;GENERALMILLS_2022_10K|89;CORNING_2021_10K|83;COCACOLA_2017_10K|60
+financebench_id_07507,The context does not contain this information.,ADOBE_2016_10K|86;ADOBE_2016_10K|61;ADOBE_2016_10K|84;ADOBE_2017_10K|93;ADOBE_2022_10K|88
+financebench_id_03856,The context does not contain this information.,COSTCO_2021_10K|28;AMERICANWATERWORKS_2020_10K|65;GENERALMILLS_2022_10K|89;WALMART_2019_10K|32;GENERALMILLS_2019_10K|108
+financebench_id_00438,The context does not contain this information.,ADOBE_2016_10K|98;ADOBE_2022_10K|57;ADOBE_2016_10K|3;ADOBE_2017_10K|3;ADOBE_2022_10K|64
+financebench_id_00591,The context does not contain this information.,ADOBE_2015_10K|77;ADOBE_2022_10K|56;ADOBE_2017_10K|60;ADOBE_2016_10K|64;ADOBE_2016_10K|79
+financebench_id_01319,0,AES_2022_10K|201;AES_2022_10K|201;AES_2022_10K|83;LOCKHEEDMARTIN_2021_10K|38;AMERICANEXPRESS_2022_10K|144
+financebench_id_00540,The context does not contain this information.,AES_2022_10K|201;AES_2022_10K|81;AES_2022_10K|81;AES_2022_10K|201;CVSHEALTH_2018_10K|290
+financebench_id_10420,The context does not contain this information.,WALMART_2018_10K|39;WALMART_2020_10K|33;WALMART_2019_10K|32;WALMART_2020_10K|34;WALMART_2019_10K|32
+financebench_id_06655,The context does not contain this information.,WALMART_2018_10K|63;JPMORGAN_2022_10K|263;COSTCO_2021_10K|42;LOCKHEEDMARTIN_2020_10K|104;JPMORGAN_2022_10K|325
+financebench_id_08135,The context does not contain this information.,AMAZON_2019_10K|48;AMAZON_2019_10K|30;COSTCO_2021_10K|22;AMAZON_2017_10K|25;AMAZON_2017_10K|25
+financebench_id_08286,The context does not contain this information.,AMAZON_2019_10K|34;AMAZON_2019_10K|40;AMAZON_2019_10K|30;CORNING_2021_10K|29;AMAZON_2019_10K|39
+financebench_id_03882,"Amcor’s year‑end FY2020 net accounts receivable (Trade receivables, net) was **$1,615.9 million**.",AMCOR_2020_10K|49;AMCOR_2023_10K|51;AMCOR_2023Q2_10Q|6;AMCOR_2023_10K|34;AMCOR_2023Q4_EARNINGS|1
+financebench_id_01935,"The filing’s key agenda was to disclose that Amcor Finance (USA), Inc. and Amcor Flexibles North America, Inc. had entered into supplemental indentures (a Second Supplemental Indenture and a First Supplemental Indenture) with the trustee to govern the company’s 3.625 % Guaranteed Senior Notes due 2026 and 4.500 % Guaranteed Senior Notes due 2028.",AMCOR_2022_8K_dated-2022-07-01|1;AMCOR_2023Q2_10Q|6;AMCOR_2020_10K|118;AMCOR_2020_10K|117;AMCOR_2022_8K_dated-2022-07-01|0
+financebench_id_00799,The context does not contain this information.,AMCOR_2023Q4_EARNINGS|2;AMCOR_2023Q4_EARNINGS|6;AMCOR_2023Q4_EARNINGS|0;AMCOR_2023_10K|34;AMCOR_2023Q2_10Q|6
+financebench_id_01079,The context does not contain this information.,AMCOR_2023Q2_10Q|6;AMCOR_2023_10K|29;AMCOR_2023Q2_10Q|33;AMCOR_2023_10K|151;AMCOR_2023Q2_10Q|53
+financebench_id_01148,"Amcor primarily operates in the packaging industry, producing flexible and rigid packaging solutions for food, beverage, pharmaceutical, medical, home and personal‑care products.",AMCOR_2023Q4_EARNINGS|5;AMCOR_2020_10K|24;AMCOR_2023_10K|29;AMCOR_2023Q2_10Q|33;AMCOR_2023_10K|54
+financebench_id_00684,The context does not contain this information.,AMCOR_2023Q4_EARNINGS|6;AMCOR_2020_10K|30;AMCOR_2023Q2_10Q|41;AMCOR_2023Q4_EARNINGS|1;AMCOR_2023_10K|34
+financebench_id_01936,The context does not contain this information.,AMCOR_2020_10K|66;AMCOR_2020_10K|102;AMCOR_2020_10K|66;AMCOR_2022_8K_dated-2022-07-01|1;AMCOR_2023_10K|68
+financebench_id_01928,The context does not contain this information.,AMCOR_2023Q4_EARNINGS|0;AMCOR_2023_10K|34;AMCOR_2023Q2_10Q|41;AMCOR_2020_10K|30;AMCOR_2023Q4_EARNINGS|2
+financebench_id_01930,The context does not contain this information.,AMCOR_2023Q4_EARNINGS|2;AMCOR_2023Q4_EARNINGS|1;AMCOR_2023Q4_EARNINGS|0;AMCOR_2023Q2_10Q|4;AMCOR_2023Q2_10Q|35
+financebench_id_03069,The context does not contain this information.,PEPSICO_2021_10K|70;AMD_2015_10K|42;AMD_2015_10K|33;AMD_2015_10K|3;AMD_2015_10K|35
+financebench_id_00222,The context does not contain this information.,AMERICANEXPRESS_2022_10K|15;BOEING_2018_10K|96;AES_2022_10K|115;JPMORGAN_2022_10K|19;ACTIVISIONBLIZZARD_2019_10K|75
+financebench_id_00995,"AMD sells the following major products and services as of FY22:
+
+- **Microprocessors** for desktop, notebook, and server platforms:  
+  - Desktop/Notebook: AMD Ryzen, Ryzen PRO, Ryzen Threadripper, Ryzen Threadripper PRO, AMD Athlon, AMD Athlon PRO, AMD PRO A‑Series.  
+  - Server: AMD EPYC processors.  
+
+- **Graphics solutions**:  
+  - Consumer graphics: AMD Radeon.  
+  - Embedded graphics: AMD Embedded Radeon.  
+  - Professional graphics: AMD Radeon PRO.  
+  - Data‑center graphics: Radeon Instinct, Radeon PRO V‑series, AMD Instinct accelerators.  
+
+- **Chipsets** under the AMD trademark.  
+
+- **Services**:  
+  - Warranty coverage (up to three‑year limited warranties for certain products).  
+  - Enterprise‑grade solutions (AMD PRO) that provide extended image stability, security, and manageability.",AMD_2022_10K|10;AMD_2015_10K|6;AMD_2015_10K|8;AMD_2015_10K|8;AMD_2015_10K|204
+financebench_id_01198,"The FY22 revenue change was driven primarily by AMD’s strategic acquisitions of Xilinx, Inc. in February 2022 and Pensando Systems, Inc. in May 2022, which expanded its product portfolio into FPGAs, Adaptive SoCs, ACAPs and data‑center solutions and opened new markets.",AMD_2022_10K|23;AMD_2022_10K|42;AMD_2015_10K|99;AMD_2022_10K|103;AMD_2015_10K|3
+financebench_id_00917,The context does not contain this information.,AMD_2015_10K|35;AES_2022_10K|95;COCACOLA_2022_10K|49;GENERALMILLS_2022_10K|36;BLOCK_2016_10K|82
+financebench_id_01279,The context does not contain this information.,MGMRESORTS_2018_10K|44;WALMART_2020_10K|55;BOEING_2018_10K|71;COSTCO_2021_10K|39;AMCOR_2023Q2_10Q|7
+financebench_id_00563,The context does not contain this information.,AMD_2015_10K|55;CORNING_2022_10K|27;AMD_2015_10K|204;AMD_2022_10K|3;AMD_2022_10K|53
+financebench_id_00757,The context does not contain this information.,AMD_2022_10K|3;AMD_2015_10K|6;AMD_2015_10K|7;AMD_2022_10K|10;AMD_2022_10K|4
+financebench_id_00476,The context does not contain this information.,AMERICANEXPRESS_2022_10K|259;AMERICANEXPRESS_2022_10K|161;AMERICANEXPRESS_2022_10K|258;AMERICANEXPRESS_2022_10K|0;AMERICANEXPRESS_2022_10K|251
+financebench_id_01028,"American Express primarily operates in the United States and in key global markets that account for a large share of its billed business outside the U.S.—namely the United Kingdom, the European Union, Australia, Japan, Canada and Mexico—alongside a broad presence in the remaining 103 countries and territories worldwide.",AMERICANEXPRESS_2022_10K|5;AMERICANEXPRESS_2022_10K|4;AMERICANEXPRESS_2022_10K|4;AMERICANEXPRESS_2022_10K|253;AMERICANEXPRESS_2022_10K|39
+financebench_id_00723,The context does not contain this information.,BLOCK_2020_10K|52;AES_2022_10K|95;3M_2018_10K|28;COCACOLA_2022_10K|49;COCACOLA_2021_10K|48
+financebench_id_00720,The context does not contain this information.,BLOCK_2016_10K|41;BLOCK_2020_10K|52;BLOCK_2016_10K|40;NIKE_2023_10K|41;AMERICANEXPRESS_2022_10K|64
+financebench_id_01351,The effective tax rate fell by **3.0 percentage points** (from 24.6 % in FY2021 to 21.6 % in FY2022).,AMERICANEXPRESS_2022_10K|48;ULTABEAUTY_2023_10K|71;COSTCO_2021_10K|56;NIKE_2021_10K|75;WALMART_2020_10K|74
+financebench_id_01964,The context does not contain this information.,AMERICANEXPRESS_2022_10K|91;AMERICANEXPRESS_2022_10K|161;AMERICANEXPRESS_2022_10K|0;AMERICANEXPRESS_2022_10K|125;AMERICANEXPRESS_2022_10K|4
+financebench_id_01981,The context does not contain this information.,AMERICANEXPRESS_2022_10K|4;AMERICANEXPRESS_2022_10K|4;AMERICANEXPRESS_2022_10K|187;AMERICANEXPRESS_2022_10K|27;AMERICANEXPRESS_2022_10K|175
+financebench_id_05718,The context does not contain this information.,AMERICANWATERWORKS_2022_10K|84;AMERICANWATERWORKS_2021_10K|87;AMERICANWATERWORKS_2020_10K|85;AMERICANWATERWORKS_2022_10K|82;AMERICANWATERWORKS_2021_10K|83
+financebench_id_04254,"American Water Works’s FY2021 unadjusted EBITDA is **$1,832 million**.",AMERICANWATERWORKS_2022_10K|84;AMERICANWATERWORKS_2021_10K|87;AMERICANWATERWORKS_2020_10K|85;AMERICANWATERWORKS_2022_10K|82;AMERICANWATERWORKS_2021_10K|85
+financebench_id_00070,The context does not contain this information.,AMERICANWATERWORKS_2022_10K|141;AMERICANWATERWORKS_2022_10K|81;AMERICANWATERWORKS_2021_10K|141;AMERICANWATERWORKS_2022_10K|86;AMERICANWATERWORKS_2021_10K|84
+financebench_id_02608,The context does not contain this information.,GENERALMILLS_2020_10K|39;GENERALMILLS_2022_10K|36;GENERALMILLS_2019_10K|43;BESTBUY_2019_10K|24;BESTBUY_2017_10K|80
+financebench_id_04417,The context does not contain this information.,BESTBUY_2019_10K|25;BESTBUY_2019_10K|90;BESTBUY_2024Q2_10Q|13;BESTBUY_2019_10K|31;ULTABEAUTY_2023_10K|40
+financebench_id_00685,The context does not contain this information.,BESTBUY_2024Q2_10Q|13;BESTBUY_2019_10K|24;BESTBUY_2019_10K|26;BESTBUY_2017_10K|80;BESTBUY_2017_10K|33
+financebench_id_01077,The context does not contain this information.,BESTBUY_2017_10K|102;BESTBUY_2023_10K|68;BESTBUY_2019_10K|100;BESTBUY_2017_10K|103;BESTBUY_2023_10K|21
+financebench_id_01275,The context does not contain this information.,WALMART_2020_10K|55;BESTBUY_2017_10K|59;AMERICANWATERWORKS_2021_10K|69;AMERICANWATERWORKS_2021_10K|70;COCACOLA_2017_10K|63
+financebench_id_00288,The context does not contain this information.,BESTBUY_2023_10K|28;BESTBUY_2023_10K|28;ULTABEAUTY_2023_10K|59;CVSHEALTH_2022_10K|88;BOEING_2022_10K|42
+financebench_id_00460,The context does not contain this information.,BESTBUY_2023_10K|25;BESTBUY_2023_10K|25;BESTBUY_2019_10K|100;BESTBUY_2019_10K|31;BESTBUY_2017_10K|103
+financebench_id_01902,The context does not contain this information.,BESTBUY_2019_10K|16;BESTBUY_2017_10K|103;BESTBUY_2023_10K|25;BESTBUY_2017_10K|16;BESTBUY_2023_10K|21
+financebench_id_04660,The context does not contain this information.,3M_2023Q2_10Q|70;3M_2018_10K|43;3M_2022_10K|37;3M_2022_10K|37;CORNING_2022_10K|33
+financebench_id_03838,The context does not contain this information.,JPMORGAN_2022_10K|48;GENERALMILLS_2019_10K|38;JPMORGAN_2022Q2_10Q|30;VERIZON_2021_10K|90;JPMORGAN_2023Q2_10Q|34
+financebench_id_07661,$848.15 million.,BLOCK_2020_10K|16;BLOCK_2016_10K|75;BLOCK_2016_10K|72;BLOCK_2020_10K|89;GENERALMILLS_2020_10K|17
+financebench_id_10285,The context does not contain this information.,JPMORGAN_2022_10K|66;BOEING_2018_10K|55;BOEING_2018_10K|56;BOEING_2022_10K|61;JPMORGAN_2022_10K|70
+financebench_id_00517,"Yes. In FY 2022 the following segments each accounted for more than 20 % of Boeing’s total revenue of $66,608 million:
+
+- Commercial Airplanes – $25,867 million (≈ 38.9 %)
+- Defense, Space & Security – $23,162 million (≈ 34.8 %)
+- Global Services – $17,611 million (≈ 26.5 %)",BOEING_2022_10K|54;BOEING_2022_10K|61;BOEING_2018_10K|49;BOEING_2018_10K|55;BOEING_2022_10K|2
+financebench_id_01091,The context does not contain this information.,BOEING_2022_10K|112;BOEING_2022_10K|1;BOEING_2022_10K|118;LOCKHEEDMARTIN_2021_10K|20;LOCKHEEDMARTIN_2021_10K|33
+financebench_id_00678,The context does not contain this information.,BOEING_2022_10K|61;BOEING_2022_10K|62;BOEING_2022_10K|23;BOEING_2018_10K|19;BOEING_2018_10K|56
+financebench_id_01290,The context does not contain this information.,BOEING_2022_10K|61;BOEING_2022_10K|54;BOEING_2022_10K|56;BOEING_2022_10K|128;BOEING_2022_10K|127
+financebench_id_00464,"Yes. Boeing’s business is subject to cyclicality, as the airline industry is described as “cyclical” with significant profit swings.",BOEING_2022_10K|7;BOEING_2018_10K|32;BOEING_2022_10K|6;BOEING_2022_10K|62;BOEING_2022_10K|61
+financebench_id_00494,Boeing forecasts that production will gradually rise to about **5 aircraft per month in FY 2023**.,BOEING_2022_10K|37;BOEING_2022_10K|34;BOEING_2018_10K|29;BOEING_2022_10K|80;BOEING_2022_10K|54
+financebench_id_00585,The context does not contain this information.,ULTABEAUTY_2023_10K|71;COSTCO_2021_10K|56;AMCOR_2020_10K|93;PAYPAL_2022_10K|116;AMERICANEXPRESS_2022_10K|48
+financebench_id_03473,The context does not contain this information.,WALMART_2020_10K|32;WALMART_2018_10K|38;WALMART_2018_10K|39;COCACOLA_2021_10K|63;COCACOLA_2022_10K|64
+financebench_id_09724,The context does not contain this information.,COCACOLA_2022_10K|68;COCACOLA_2021_10K|67;COCACOLA_2017_10K|81;COCACOLA_2017_10K|48;COCACOLA_2022_10K|66
+financebench_id_06272,The context does not contain this information.,COCACOLA_2021_10K|67;COCACOLA_2022_10K|68;COCACOLA_2022_10K|66;COCACOLA_2021_10K|65;COCACOLA_2017_10K|48
+financebench_id_10130,44.00 days,CORNING_2022_10K|88;CORNING_2022_10K|127;CORNING_2020_10K|130;CORNING_2021_10K|40;CORNING_2022_10K|75
+financebench_id_02981,The context does not contain this information.,CORNING_2020_10K|92;CORNING_2021_10K|84;CORNING_2022_10K|90;COCACOLA_2021_10K|48;CORNING_2021_10K|101
+financebench_id_01346,The context does not contain this information.,CORNING_2020_10K|30;CORNING_2020_10K|29;CORNING_2021_10K|28;CORNING_2021_10K|28;CORNING_2021_10K|86
+financebench_id_00005,The context does not contain this information.,CORNING_2021_10K|101;CORNING_2020_10K|43;CORNING_2020_10K|31;CORNING_2021_10K|41;CORNING_2021_10K|30
+financebench_id_04209,The context does not contain this information.,COSTCO_2021_10K|37;WALMART_2020_10K|59;BESTBUY_2017_10K|54;COCACOLA_2017_10K|96;COSTCO_2021_10K|40
+financebench_id_05915,The context does not contain this information.,CVSHEALTH_2022_10K|162;CVSHEALTH_2022_10K|167;AMERICANWATERWORKS_2022_10K|116;AMERICANWATERWORKS_2020_10K|115;CVSHEALTH_2018_10K|373
+financebench_id_00790,The context does not contain this information.,CVSHEALTH_2018_10K|307;CVSHEALTH_2022_10K|113;CVSHEALTH_2018_10K|2;CVSHEALTH_2018_10K|264;CVSHEALTH_2022_10K|2
+financebench_id_01107,"Yes. CVS Health disclosed ongoing opioid‑related litigation in each of those years, including a $651 million judgment in 2022 (with an appeal pending), a $484 million settlement with Florida in 2022, and related subpoenas and requests for information in 2021 and 2020.",CVSHEALTH_2022_10K|173;CVSHEALTH_2022_10K|3;CVSHEALTH_2022_10K|2;CVSHEALTH_2022_10K|162;CVSHEALTH_2022_10K|181
+financebench_id_01244,Yes. CVS Health paid a quarterly cash dividend of $0.55 per share in Q2 FY2022.,CVSHEALTH_2022_10K|67;CVSHEALTH_2022_10K|91;CVSHEALTH_2018_10K|360;CVSHEALTH_2018_10K|62;CVSHEALTH_2022_10K|167
+financebench_id_00839,"No. Mary N. Dillon’s prior CEO roles were at Ulta Beauty (beauty retailer) and U.S. Cellular, not at a company similar to Foot Locker.",FOOTLOCKER_2022_8K_dated_2022-08-19|28;FOOTLOCKER_2022_8K_dated_2022-08-19|28;FOOTLOCKER_2022_8K_dated_2022-08-19|29;FOOTLOCKER_2022_8K_dated_2022-08-19|29;FOOTLOCKER_2022_8K_dated_2022-08-19|29
+financebench_id_00822,The context does not contain this information.,MGMRESORTS_2020_10K|120;FOOTLOCKER_2022_8K_dated-2022-05-20|1;WALMART_2020_10K|91;AMCOR_2023_10K|120;MGMRESORTS_2020_10K|118
+financebench_id_04103,The context does not contain this information.,GENERALMILLS_2019_10K|57;CORNING_2020_10K|130;GENERALMILLS_2020_10K|52;CORNING_2022_10K|90;CORNING_2021_10K|109
+financebench_id_03471,The context does not contain this information.,GENERALMILLS_2019_10K|45;GENERALMILLS_2020_10K|52;GENERALMILLS_2022_10K|49;GENERALMILLS_2020_10K|49;JPMORGAN_2022_10K|300
+financebench_id_04854,The context does not contain this information.,WALMART_2019_10K|32;WALMART_2020_10K|34;NETFLIX_2017_10K|18;VERIZON_2022_10K|41;PEPSICO_2022_10K|53
+financebench_id_10136,The context does not contain this information.,GENERALMILLS_2019_10K|45;GENERALMILLS_2020_10K|77;GENERALMILLS_2019_10K|57;GENERALMILLS_2019_10K|87;GENERALMILLS_2020_10K|49
+financebench_id_00956,"No.  In FY 2022 Johnson & Johnson’s sales grew only 1.3 % versus FY 2021, while net earnings fell 14.1 % and EPS declined 13.8 %.  These figures do not indicate high‑growth performance.",JOHNSON_JOHNSON_2022Q4_EARNINGS|0;JOHNSON_JOHNSON_2022_10K|12;JOHNSON_JOHNSON_2023Q2_EARNINGS|0;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023Q2_EARNINGS|4
+financebench_id_00669,The context does not contain this information.,BLOCK_2020_10K|52;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|5;CORNING_2020_10K|27;COCACOLA_2022_10K|47;JOHNSON_JOHNSON_2022Q4_EARNINGS|4
+financebench_id_00711,The context does not contain this information.,AMCOR_2020_10K|55;AMD_2022_10K|60;AMD_2015_10K|38;ACTIVISIONBLIZZARD_2019_10K|76;CVSHEALTH_2022_10K|98
+financebench_id_00651,"Yes. The company has raised its FY2023 guidance midpoints for adjusted operational EPS, indicating an expected acceleration in growth.",JOHNSON_JOHNSON_2023Q2_EARNINGS|0;JOHNSON_JOHNSON_2022Q4_EARNINGS|0;JOHNSON_JOHNSON_2022Q4_EARNINGS|0;PEPSICO_2023Q1_EARNINGS|9;JOHNSON_JOHNSON_2023Q2_EARNINGS|4
+financebench_id_01484,"US sales grew 2.9% in FY2022, whereas international sales fell 11.5%.",JOHNSON_JOHNSON_2023Q2_EARNINGS|0;AMAZON_2017_10K|24;JOHNSON_JOHNSON_2022Q4_EARNINGS|8;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|9;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|17
+financebench_id_01488,The Consumer Health business.,JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023Q2_EARNINGS|0;JOHNSON_JOHNSON_2022_10K|107;AMCOR_2023Q4_EARNINGS|12
+financebench_id_01490,$20 billion.,JOHNSON_JOHNSON_2023Q2_EARNINGS|0;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2022Q4_EARNINGS|13;PFIZER_2021_10K|72
+financebench_id_01491,$13.2 billion.,JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|1;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|3;JOHNSON_JOHNSON_2023Q2_EARNINGS|0
+financebench_id_01487,The context does not contain this information.,JOHNSON_JOHNSON_2023Q2_EARNINGS|0;JOHNSON_JOHNSON_2023_8K_dated-2023-08-30|9;JOHNSON_JOHNSON_2022Q4_EARNINGS|0;JOHNSON_JOHNSON_2023Q2_EARNINGS|8;CORNING_2021_10K|24
+financebench_id_00299,The context does not contain this information.,JPMORGAN_2021Q1_10Q|4;VERIZON_2021_10K|30;JPMORGAN_2021Q1_10Q|30;JPMORGAN_2022_10K|65;JPMORGAN_2021Q1_10Q|18
+financebench_id_02119,The context does not contain this information.,JPMORGAN_2022_10K|162;JPMORGAN_2022_10K|253;MGMRESORTS_2023Q2_10Q|37;PAYPAL_2022_10K|80;MGMRESORTS_2022_10K|47
+financebench_id_00206,The context does not contain this information.,JPMORGAN_2022_10K|27;COCACOLA_2022_10K|47;JPMORGAN_2022_10K|151;3M_2018_10K|37;COCACOLA_2017_10K|55
+financebench_id_00394,The context does not contain this information.,JPMORGAN_2022Q2_10Q|6;JPMORGAN_2023Q2_10Q|6;JPMORGAN_2022_10K|65;JPMORGAN_2022Q2_10Q|37;JPMORGAN_2022_10K|48
+financebench_id_02049,The context does not contain this information.,JPMORGAN_2022_10K|134;JPMORGAN_2022_10K|135;JPMORGAN_2022_10K|50;JPMORGAN_2022_10K|150;JPMORGAN_2022_10K|54
+financebench_id_10499,The context does not contain this information.,KRAFTHEINZ_2019_10K|114;KRAFTHEINZ_2019_10K|113;KRAFTHEINZ_2019_10K|51;KRAFTHEINZ_2019_10K|131;KRAFTHEINZ_2019_10K|116
+financebench_id_04412,The context does not contain this information.,LOCKHEEDMARTIN_2022_10K|64;LOCKHEEDMARTIN_2020_10K|68;LOCKHEEDMARTIN_2021_10K|67;JPMORGAN_2022_10K|92;JPMORGAN_2022_10K|92
+financebench_id_03031,The context does not contain this information.,3M_2022_10K|37;WALMART_2020_10K|38;3M_2018_10K|43;LOCKHEEDMARTIN_2020_10K|49;3M_2022_10K|37
+financebench_id_03718,The context does not contain this information.,LOCKHEEDMARTIN_2022_10K|64;LOCKHEEDMARTIN_2022_10K|65;LOCKHEEDMARTIN_2021_10K|67;LOCKHEEDMARTIN_2021_10K|65;LOCKHEEDMARTIN_2021_10K|39
+financebench_id_04171,The context does not contain this information.,MGMRESORTS_2022_10K|55;MGMRESORTS_2022_10K|48;MGMRESORTS_2020_10K|63;MGMRESORTS_2020_10K|61;MGMRESORTS_2018_10K|56
+financebench_id_03849,The context does not contain this information.,MGMRESORTS_2022_10K|37;MGMRESORTS_2023Q2_10Q|29;MGMRESORTS_2023Q2_10Q|27;MGMRESORTS_2020_10K|40;MGMRESORTS_2023Q2_10Q|23
+financebench_id_01254,The context does not contain this information.,MGMRESORTS_2022Q4_EARNINGS|5;MGMRESORTS_2020_10K|96;MGMRESORTS_2018_10K|46;MGMRESORTS_2020_10K|52;MGMRESORTS_2023Q2_10Q|22
+financebench_id_00382,Las Vegas Strip Resorts had the highest EBITDAR contribution for MGM in FY 2022.,MGMRESORTS_2023Q2_10Q|23;MGMRESORTS_2022_10K|40;MGMRESORTS_2018_10K|38;MGMRESORTS_2022_10K|40;MGMRESORTS_2020_10K|99
+financebench_id_01911,The context does not contain this information.,MGMRESORTS_2022_10K|43;MGMRESORTS_2020_10K|48;MGMRESORTS_2022_10K|42;MGMRESORTS_2020_10K|99;MGMRESORTS_2022_10K|40
+financebench_id_01912,"Regional Operations had the worst topline performance in FY 2022, with a subtotal of $37,293 million.",MGMRESORTS_2020_10K|45;MGMRESORTS_2023Q2_10Q|8;MGMRESORTS_2022_10K|64;MGMRESORTS_2022_10K|29;MGMRESORTS_2020_10K|33
+financebench_id_00407,Corporate bonds.,MGMRESORTS_2020_10K|53;MGMRESORTS_2023Q2_10Q|10;MGMRESORTS_2022_10K|47;MGMRESORTS_2020_10K|84;MGMRESORTS_2020_10K|85
+financebench_id_04700,The context does not contain this information.,COSTCO_2021_10K|23;MICROSOFT_2016_10K|41;MICROSOFT_2016_10K|1;NIKE_2021_10K|46;JOHNSON_JOHNSON_2022_10K|33
+financebench_id_00552,The context does not contain this information.,AMERICANEXPRESS_2022_10K|123;MICROSOFT_2023_10K|39;3M_2018_10K|47;3M_2018_10K|46;VERIZON_2021_10K|75
+financebench_id_04458,The context does not contain this information.,VERIZON_2022_10K|27;VERIZON_2021_10K|26;MGMRESORTS_2020_10K|48;MGMRESORTS_2022_10K|43;BLOCK_2020_10K|52
+financebench_id_03282,The context does not contain this information.,NETFLIX_2017_10K|12;MICROSOFT_2023_10K|59;CVSHEALTH_2018_10K|364;BLOCK_2020_10K|115;CORNING_2021_10K|39
+financebench_id_04302,The context does not contain this information.,NIKE_2018_10K|27;NIKE_2021_10K|34;NIKE_2021_10K|34;NIKE_2018_10K|24;NIKE_2018_10K|71
+financebench_id_03531,"$16,525 million.",NIKE_2018_10K|47;NIKE_2019_10K|53;NIKE_2021_10K|60;NIKE_2023_10K|60;NIKE_2023_10K|48
+financebench_id_04080,The context does not contain this information.,NIKE_2023_10K|60;NIKE_2021_10K|60;NIKE_2021_10K|88;NIKE_2019_10K|53;NIKE_2023_10K|87
+financebench_id_01163,The context does not contain this information.,NIKE_2019_10K|54;NIKE_2023_10K|61;NIKE_2021_10K|61;NIKE_2019_10K|39;NIKE_2018_10K|48
+financebench_id_00080,The context does not contain this information.,PAYPAL_2022_10K|7;PAYPAL_2022_10K|75;PAYPAL_2022_10K|23;PAYPAL_2022_10K|101;PAYPAL_2022_10K|103
+financebench_id_04980,The context does not contain this information.,PEPSICO_2021_10K|31;PEPSICO_2021_10K|52;PEPSICO_2022_10K|31;PEPSICO_2021_10K|62;PEPSICO_2021_10K|63
+financebench_id_01009,"PepsiCo operates globally, serving customers and consumers in **more than 200 countries and territories** as of FY 2022.",PEPSICO_2022_10K|31;PEPSICO_2021_10K|31;PEPSICO_2022_10K|481;PEPSICO_2022_10K|64;PEPSICO_2021_10K|27
+financebench_id_00735,The context does not contain this information.,PEPSICO_2021_10K|31;PEPSICO_2022_10K|31;PEPSICO_2022_10K|64;PEPSICO_2021_10K|63;PEPSICO_2023Q1_EARNINGS|15
+financebench_id_01328,0,PEPSICO_2023Q1_EARNINGS|7;PEPSICO_2023Q1_EARNINGS|12;PEPSICO_2021_10K|61;PEPSICO_2021_10K|60;PEPSICO_2022_10K|62
+financebench_id_03620,The context does not contain this information.,MGMRESORTS_2018_10K|89;GENERALMILLS_2022_10K|35;MGMRESORTS_2018_10K|40;BLOCK_2020_10K|54;GENERALMILLS_2019_10K|45
+financebench_id_04481,The context does not contain this information.,PEPSICO_2021_10K|206;MGMRESORTS_2020_10K|48;PEPSICO_2023Q1_EARNINGS|14;PEPSICO_2021_10K|276;PEPSICO_2023Q1_EARNINGS|11
+financebench_id_01482,The context does not contain this information.,PEPSICO_2023_8K_dated-2023-05-05|2;PEPSICO_2022_10K|66;PEPSICO_2021_10K|65;PEPSICO_2023_8K_dated-2023-05-05|3;PEPSICO_2022_10K|111
+financebench_id_00705,"$400,000,000.",PEPSICO_2023_8K_dated-2023-05-30|84;PEPSICO_2023_8K_dated-2023-05-30|1;PEPSICO_2023_8K_dated-2023-05-30|1;PEPSICO_2023_8K_dated-2023-05-30|1;PEPSICO_2023_8K_dated-2023-05-30|8
+financebench_id_00882,"$8,400,000,000 (US $8.4 billion).",PEPSICO_2023_8K_dated-2023-05-30|1;PEPSICO_2023_8K_dated-2023-05-30|84;PEPSICO_2023_8K_dated-2023-05-30|8;PEPSICO_2023_8K_dated-2023-05-30|1;PEPSICO_2023_8K_dated-2023-05-30|1
+financebench_id_01474,"PepsiCo raised its FY 2023 guidance because it had a strong start to the year, with resilient categories and geographies and the impact of its investments in becoming a faster, stronger, and better organization.",PEPSICO_2023Q1_EARNINGS|0;PEPSICO_2023Q1_EARNINGS|0;PEPSICO_2022_10K|245;PEPSICO_2021_10K|344;PEPSICO_2022_10K|64
+financebench_id_01476,1 percentage point.,PEPSICO_2023Q1_EARNINGS|0;PEPSICO_2023Q1_EARNINGS|2;PEPSICO_2023Q1_EARNINGS|11;PEPSICO_2023Q1_EARNINGS|0;PEPSICO_2021_10K|61
+financebench_id_00302,The context does not contain this information.,Pfizer_2023Q2_10Q|40;Pfizer_2023Q2_10Q|12;PFIZER_2021_10K|5;PFIZER_2021_10K|44;PFIZER_2021_10K|135
+financebench_id_00702,The context does not contain this information.,PFIZER_2021_10K|41;Pfizer_2023Q2_10Q|12;Pfizer_2023Q2_10Q|40;PFIZER_2021_10K|61;PFIZER_2021_10K|38
+financebench_id_02416,The context does not contain this information.,PFIZER_2021_10K|111;PFIZER_2021_10K|112;Pfizer_2023Q2_10Q|39;PFIZER_2021_10K|4;PFIZER_2021_10K|59
+financebench_id_00283,70 million USD.,PFIZER_2021_10K|70;PFIZER_2021_10K|109;PFIZER_2021_10K|62;Pfizer_2023Q2_10Q|40;PFIZER_2021_10K|74
+financebench_id_00724,The context does not contain this information.,PFIZER_2021_10K|109;PFIZER_2021_10K|38;PFIZER_2021_10K|38;PFIZER_2021_10K|38;PFIZER_2021_10K|32
+financebench_id_02419,"Yes.  As of Q2 2023 Pfizer is in the process of separating its Upjohn business, incurring about $700 million in separation costs.",Pfizer_2023Q2_10Q|12;Pfizer_2023Q2_10Q|40;PFIZER_2021_10K|106;Pfizer_2023Q2_10Q|39;Pfizer_2023Q2_10Q|9
+financebench_id_00746,The context does not contain this information.,ULTABEAUTY_2023_10K|31;ULTABEAUTY_2023_10K|82;ULTABEAUTY_2023_10K|0;ULTABEAUTY_2023_10K|79;ULTABEAUTY_2023Q4_EARNINGS|0
+financebench_id_00521,The context does not contain this information.,ULTABEAUTY_2023_10K|6;ULTABEAUTY_2023_10K|58;ULTABEAUTY_2023_10K|4;ULTABEAUTY_2023_10K|54;ULTABEAUTY_2023_10K|41
+financebench_id_00601,"Lower marketing spend, higher sales that boosted incentive‑compensation leverage, and deleveraging of corporate overhead and store payroll/benefits (through wage‑investment initiatives) drove the drop in SG&A as a percent of net sales.",BESTBUY_2023_10K|24;3M_2023Q2_10Q|62;BESTBUY_2023_10K|25;COSTCO_2021_10K|26;ULTABEAUTY_2023_10K|37
+financebench_id_00603,The context does not contain this information.,ULTABEAUTY_2023_10K|6;ULTABEAUTY_2023_10K|58;ULTABEAUTY_2023_10K|4;ULTABEAUTY_2023_10K|41;ULTABEAUTY_2023Q4_EARNINGS|7
+financebench_id_00605,The context does not contain this information.,ULTABEAUTY_2023Q4_EARNINGS|0;ULTABEAUTY_2023_10K|41;ULTABEAUTY_2023Q4_EARNINGS|8;ULTABEAUTY_2023_10K|32;ULTABEAUTY_2023_10K|54
+financebench_id_00606,The context does not contain this information.,ULTABEAUTY_2023Q4_EARNINGS|0;ULTABEAUTY_2023_10K|54;ULTABEAUTY_2023Q4_EARNINGS|7;ULTABEAUTY_2023Q4_EARNINGS|0;ULTABEAUTY_2023_10K|9
+financebench_id_00859,"Cross‑currency swaps – $32,502 million.",VERIZON_2021_10K|84;PEPSICO_2021_10K|97;PEPSICO_2022_10K|38;LOCKHEEDMARTIN_2022_10K|100;AMERICANEXPRESS_2022_10K|77
+financebench_id_02024,The context does not contain this information.,AMERICANWATERWORKS_2022_10K|59;VERIZON_2021_10K|30;VERIZON_2021_10K|19;VERIZON_2021_10K|42;VERIZON_2022_10K|97
+financebench_id_00216,The context does not contain this information.,VERIZON_2021_10K|99;VERIZON_2021_10K|58;VERIZON_2022_10K|44;VERIZON_2021_10K|21;JPMORGAN_2021Q1_10Q|104
+financebench_id_00215,"Yes. Verizon’s FY 2022 capital program was projected at $16.5 billion–$17.5 billion, with an additional $5.0 billion–$6.0 billion for C‑Band, totaling roughly $21.5 billion–$23.5 billion in capital expenditures. Its property, plant and equipment balance was $307.7 billion, and cash and equivalents were only $2.6 billion, indicating a highly capital‑intensive business.",VERIZON_2021_10K|35;VERIZON_2022_10K|55;VERIZON_2021_10K|52;VERIZON_2022_10K|4;VERIZON_2021_10K|35
+financebench_id_00566,The context does not contain this information.,VERIZON_2021_10K|37;VERIZON_2022_10K|67;VERIZON_2021_10K|37;VERIZON_2021_10K|75;VERIZON_2021_10K|36
+financebench_id_06247,The context does not contain this information.,WALMART_2018_10K|236;WALMART_2018_10K|63;WALMART_2019_10K|53;WALMART_2020_10K|152;WALMART_2018_10K|101
+financebench_id_04784,-0.1 % (a 0.1 percentage‑point decline in operating‑income margin from FY2018 to FY2019).,WALMART_2020_10K|36;WALMART_2020_10K|62;WALMART_2020_10K|80;WALMART_2018_10K|38;WALMART_2018_10K|41
+financebench_id_06741,The context does not contain this information.,VERIZON_2022_10K|27;MGMRESORTS_2018_10K|89;MGMRESORTS_2020_10K|48;VERIZON_2021_10K|26;WALMART_2020_10K|72

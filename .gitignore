@@ -12,3 +12,6 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+#Notebook
+notebooks/07_basic_rag1.ipynb
